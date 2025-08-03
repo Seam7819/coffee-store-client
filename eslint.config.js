@@ -15,6 +15,9 @@ export default defineConfig([
     ],
     languageOptions: {
       ecmaVersion: 2020,
+      env: {
+        node: true, // Enable Node.js globals like `require` and `module`
+      },
       globals: globals.browser,
       parserOptions: {
         ecmaVersion: 'latest',
