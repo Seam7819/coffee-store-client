@@ -1,11 +1,16 @@
 import Header from "../Components/Header";
 import Banner from "../Components/Banner";
 import About from "../Components/About";
-import { Link } from "react-router-dom";
+import { Link, useLoaderData } from "react-router-dom";
 import { TbCoffee } from "react-icons/tb";
+import Card from "../Components/Card";
 
 
 const Home = () => {
+
+    const coffeeData = useLoaderData()
+    console.log(coffeeData);
+
     return (
         <div className="max-w-screen-xl mx-auto">
             <header>
@@ -24,7 +29,7 @@ const Home = () => {
             </div>
 
 
-            {/* coffee card section */}
+            {/* coffee Add section */}
             <div className="my-16">
                 <p className="text-center">
                     --- Sip & Savor ---
@@ -34,9 +39,17 @@ const Home = () => {
                 </h1>
                 <div className="flex justify-center mt-6">
                     <Link className="btn bg-[#E3B577]" to='/addCoffee'>
-                    Add Coffee <TbCoffee></TbCoffee>
-                </Link>
+                        Add Coffee <TbCoffee></TbCoffee>
+                    </Link>
                 </div>
+            </div>
+
+            
+            {/* coffee card section  */}
+            <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                {
+                    coffeeData.map(coffee => <Card coffee={coffee} key={coffee._id}></Card>)
+                }
             </div>
 
         </div>

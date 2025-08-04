@@ -1,8 +1,8 @@
-
+import error from "../../public/404/404.gif"
 const ErrorPage = () => {
     return (
         <div>
-            <h1>404 not found</h1>
+            <img className="w-screen h-screen" src={error} alt="" />
         </div>
     );
 };

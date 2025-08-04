@@ -11,7 +11,7 @@ const About = () => {
                     <h3 className="text-lg font-bold mt-1">
                         Awesome Aroma
                     </h3>
-                    <p className="text-xs mt-1">
+                    <p className="text-xs mt-1 text-slate-600">
                         You will definitely be a fan of the design <br /> & aroma of your coffee
                     </p>
                 </div>
@@ -20,7 +20,7 @@ const About = () => {
                     <h3 className="text-lg font-bold mt-1">
                         High Quality
                     </h3>
-                    <p className="text-xs mt-1">
+                    <p className="text-xs mt-1 text-slate-600">
                         We served the coffee to you maintaining <br /> the best quality
                     </p>
                 </div>
@@ -29,7 +29,7 @@ const About = () => {
                     <h3 className="text-lg font-bold mt-1">
                         Pure Grades
                     </h3>
-                    <p className="text-xs mt-1">
+                    <p className="text-xs mt-1 text-slate-600">
                         The coffee is made of the green coffee <br /> beans which you will love
                     </p>
                 </div>

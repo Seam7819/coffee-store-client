@@ -9,11 +9,13 @@ import Home from './Pages/Home';
 import ErrorPage from './Pages/ErrorPage';
 import AddCoffee from './Pages/addCoffee';
 import UpdateCoffee from './Pages/UpdateCoffee';
+import CoffeeDetails from './Components/CoffeeDetails';
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <Home></Home>,
+    loader: () => fetch ('http://localhost:5000/addCoffee'),
     errorElement: <ErrorPage></ErrorPage>,
   },
   {
@@ -21,8 +23,14 @@ const router = createBrowserRouter([
     element: <AddCoffee></AddCoffee>
   },
   {
-    path: 'updateCoffee',
-    element: <UpdateCoffee></UpdateCoffee>
+    path: '/updateCoffee/:id',
+    element: <UpdateCoffee></UpdateCoffee>,
+    loader: ({params}) => fetch(`http://localhost:5000/addCoffee/${params.id}`)
+  },
+  {
+    path: '/addCoffee/:id',
+    element: <CoffeeDetails></CoffeeDetails>,
+    loader: ({params}) => fetch(`http://localhost:5000/addCoffee/${params.id}`)
   }
 ]);
 
